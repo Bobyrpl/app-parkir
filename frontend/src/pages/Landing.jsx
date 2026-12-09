@@ -17,7 +17,8 @@ const BRAND_NAME = "Sistem Parkir Pelabuhan";
 const BRAND_LOCATION = "Pelabuhan Tanjung Perak";
 const BRAND_ADDRESS =
   "Jl. Perak Timur, Pelabuhan Tanjung Perak, Surabaya, Jawa Timur";
-const BRAND_FOOTER = "2026 Sistem Manajemen Parkir pelabuhan Tanjung perak. All rights reserved by Abdulloh Mahbubi SMK N 1 Sanden."
+const BRAND_FOOTER =
+  "2026 Sistem Manajemen Parkir pelabuhan Tanjung perak. All rights reserved by Abdulloh Mahbubi SMK N 1 Sanden.";
 
 const KOMENTAR_MAX_LEN = 300;
 
@@ -167,10 +168,16 @@ const KOMENTAR_SEED = [
   },
   {
     id: "seed-3",
-    nama: "buby",
-    teks: "Apa bila komentar ini muncul maka website yg anda kunjungi sudah tidak aktif ",
+    nama: "buby-dev",
+    teks: "Apa bila komentar ini muncul maka website yg anda kunjungi sudah tidak aktif! ",
     rating: 5,
-  }
+  },
+  {
+    id: "seed-4",
+    nama: "buby-dev",
+    teks: "Jika semangatmu hilang ,Ingatlah betapa semangatnya dirimu saat pertama kali kamu memulainya   -buby",
+    rating: 5,
+  },
 ];
 
 // Fallback saat GET /api/transaksi/rekap-harian-publik gagal diakses
@@ -571,7 +578,13 @@ export default function Landing() {
                 aria-label="Tutup menu"
                 className="h-9 w-9 flex items-center justify-center rounded-full text-neutral-500 hover:bg-neutral-100 hover:text-neutral-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
               >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
                   <path
                     d="M6 6l12 12M18 6L6 18"
                     stroke="currentColor"
@@ -631,7 +644,13 @@ export default function Landing() {
                   : "text-white hover:bg-white/10 focus-visible:ring-white"
               }`}
             >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
                 <path
                   d="M4 6h16M4 12h16M4 18h16"
                   stroke="currentColor"
@@ -643,7 +662,9 @@ export default function Landing() {
             <Link
               to="/"
               className={`flex items-center gap-2.5 min-w-0 rounded-sm focus-visible:outline-none focus-visible:ring-2 ${
-                scrolled ? "focus-visible:ring-neutral-900" : "focus-visible:ring-white"
+                scrolled
+                  ? "focus-visible:ring-neutral-900"
+                  : "focus-visible:ring-white"
               }`}
             >
               <div className="min-w-0 leading-tight">
@@ -720,8 +741,8 @@ export default function Landing() {
 
         <div className="relative z-20 h-full flex flex-col justify-center px-6 md:px-12 lg:px-24 max-w-4xl">
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight text-white mb-6">
-             System Kelola Parkir <br className="hidden md:block" />
-            <span className="text-[#C90000]">cepat &amp; rapi </span> 
+            System Kelola Parkir <br className="hidden md:block" />
+            <span className="text-[#C90000]">cepat &amp; rapi </span>
           </h1>
           <p className="text-lg md:text-xl text-white max-w-xl mb-10 leading-relaxed font-light">
             Sistem manajemen parkir terpadu untuk Admin, Petugas, dan Owner
@@ -755,16 +776,20 @@ export default function Landing() {
           </h2>
           <p className="text-neutral-500 leading-relaxed max-w-md mb-8">
             Parkir ini menyatukan pencatatan transaksi, tarif otomatis, dan
-            pelaporan dalam satu sistem, sehingga petugas di lapangan dan
-            owner di kantor melihat data yang sama secara real-time.
+            pelaporan dalam satu sistem, sehingga petugas di lapangan dan owner
+            di kantor melihat data yang sama secara real-time.
           </p>
           <div className="space-y-5 max-w-md">
             {ROLES.map((r) => (
               <div key={r.name} className="flex gap-4">
                 <span className="shrink-0 mt-0.5 h-1.5 w-1.5 rounded-full bg-neutral-900" />
                 <div>
-                  <p className="text-sm font-semibold text-neutral-900">{r.name}</p>
-                  <p className="text-sm text-neutral-500 leading-relaxed">{r.desc}</p>
+                  <p className="text-sm font-semibold text-neutral-900">
+                    {r.name}
+                  </p>
+                  <p className="text-sm text-neutral-500 leading-relaxed">
+                    {r.desc}
+                  </p>
                 </div>
               </div>
             ))}
@@ -778,7 +803,9 @@ export default function Landing() {
                 <div className="text-5xl md:text-6xl font-medium tracking-tight mb-2 tabular-nums">
                   {s.value}
                 </div>
-                <div className="text-sm text-neutral-500 max-w-[180px]">{s.label}</div>
+                <div className="text-sm text-neutral-500 max-w-[180px]">
+                  {s.label}
+                </div>
               </div>
             ))}
           </div>
@@ -792,26 +819,37 @@ export default function Landing() {
       </section>
 
       {/* ================= Fitur ================= */}
-      <section id="fitur" className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32">
+      <section
+        id="fitur"
+        className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32"
+      >
         <div className="mb-12 max-w-lg">
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
             Kenapa <span className="text-[#C90000]">Pakai</span> Parkir ini?
           </h2>
           <p className="text-neutral-500 leading-relaxed">
-            Dirancang untuk kecepatan transaksi di lapangan hingga laporan
-            data akurat bagi owner.
+            Dirancang untuk kecepatan transaksi di lapangan hingga laporan data
+            akurat bagi owner.
           </p>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {FEATURES.map((f) => (
             <Card key={f.title} hoverable className="h-full">
               <div className="h-11 w-11 rounded-full bg-neutral-100 flex items-center justify-center mb-6 text-neutral-900">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
                   {f.icon}
                 </svg>
               </div>
               <h3 className="text-lg font-semibold mb-2">{f.title}</h3>
-              <p className="text-sm text-neutral-500 leading-relaxed">{f.desc}</p>
+              <p className="text-sm text-neutral-500 leading-relaxed">
+                {f.desc}
+              </p>
             </Card>
           ))}
         </div>
@@ -837,7 +875,9 @@ export default function Landing() {
               className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute bottom-6 left-6 right-6 z-20">
-              <p className="text-white font-semibold text-lg">Pelabuhan Tanjung Perak</p>
+              <p className="text-white font-semibold text-lg">
+                Pelabuhan Tanjung Perak
+              </p>
               <p className="text-white text-sm">
                 Gerbang &amp; cetak struk otomatis, aktif realtime
               </p>
@@ -878,11 +918,17 @@ export default function Landing() {
             {grafikLoading ? (
               <p className="text-sm text-neutral-500">Memuat data...</p>
             ) : grafikData.length === 0 ? (
-              <p className="text-sm text-neutral-500">Belum ada data transaksi.</p>
+              <p className="text-sm text-neutral-500">
+                Belum ada data transaksi.
+              </p>
             ) : (
               <ResponsiveContainer width="100%" height={280}>
                 <LineChart data={grafikData}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#e5e5e5" vertical={false} />
+                  <CartesianGrid
+                    strokeDasharray="3 3"
+                    stroke="#e5e5e5"
+                    vertical={false}
+                  />
                   <XAxis
                     dataKey="label"
                     stroke="#737373"
@@ -950,12 +996,19 @@ export default function Landing() {
                     {i + 1}
                   </span>
                   {i < ALUR.length - 1 && (
-                    <span className="w-px flex-1 bg-neutral-200 mt-2" aria-hidden="true" />
+                    <span
+                      className="w-px flex-1 bg-neutral-200 mt-2"
+                      aria-hidden="true"
+                    />
                   )}
                 </div>
                 <div className="pb-2">
-                  <p className="text-sm font-semibold text-neutral-900 mb-1">{a.title}</p>
-                  <p className="text-sm text-neutral-500 leading-relaxed">{a.desc}</p>
+                  <p className="text-sm font-semibold text-neutral-900 mb-1">
+                    {a.title}
+                  </p>
+                  <p className="text-sm text-neutral-500 leading-relaxed">
+                    {a.desc}
+                  </p>
                 </div>
               </div>
             ))}
@@ -966,7 +1019,10 @@ export default function Landing() {
       {/* ================= Testimoni ================= */}
 
       {/* ================= METODE PEMBAYARAN ================= */}
-      <section id="pembayaran" className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32">
+      <section
+        id="pembayaran"
+        className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32"
+      >
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
             Metode <span className="text-[#C90000]">Pembayaran</span>
@@ -980,14 +1036,24 @@ export default function Landing() {
           <Card hoverable>
             <div className="flex items-start gap-4">
               <div className="h-12 w-12 rounded-2xl bg-green-100 flex items-center justify-center flex-shrink-0">
-                <svg className="w-6 h-6 text-green-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <svg
+                  className="w-6 h-6 text-green-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
                   <circle cx="12" cy="12" r="1" />
                   <path d="M12 2v2m0 16v2M4.22 4.22l1.41 1.41m8.74 8.74l1.41 1.41M2 12h2m16 0h2M4.22 19.78l1.41-1.41m8.74-8.74l1.41-1.41" />
                 </svg>
               </div>
               <div>
-                <h3 className="font-semibold text-neutral-900 mb-1">Uang Tunai</h3>
-                <p className="text-sm text-neutral-500">Pembayaran langsung dengan uang tunai di lokasi parkir</p>
+                <h3 className="font-semibold text-neutral-900 mb-1">
+                  Uang Tunai
+                </h3>
+                <p className="text-sm text-neutral-500">
+                  Pembayaran langsung dengan uang tunai di lokasi parkir
+                </p>
               </div>
             </div>
           </Card>
@@ -996,14 +1062,22 @@ export default function Landing() {
           <Card hoverable>
             <div className="flex items-start gap-4">
               <div className="h-12 w-12 rounded-2xl bg-blue-100 flex items-center justify-center flex-shrink-0">
-                <svg className="w-6 h-6 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <svg
+                  className="w-6 h-6 text-blue-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
                   <rect x="3" y="3" width="18" height="18" rx="2" />
                   <path d="M3 9h18M9 3v18" />
                 </svg>
               </div>
               <div>
                 <h3 className="font-semibold text-neutral-900 mb-1">QRIS</h3>
-                <p className="text-sm text-neutral-500">Scan kode QR untuk pembayaran digital instan</p>
+                <p className="text-sm text-neutral-500">
+                  Scan kode QR untuk pembayaran digital instan
+                </p>
               </div>
             </div>
           </Card>
@@ -1012,14 +1086,24 @@ export default function Landing() {
           <Card hoverable>
             <div className="flex items-start gap-4">
               <div className="h-12 w-12 rounded-2xl bg-purple-100 flex items-center justify-center flex-shrink-0">
-                <svg className="w-6 h-6 text-purple-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <svg
+                  className="w-6 h-6 text-purple-600"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
                   <rect x="2" y="5" width="20" height="14" rx="2" />
                   <path d="M2 10h20M18 15h.01" />
                 </svg>
               </div>
               <div>
-                <h3 className="font-semibold text-neutral-900 mb-1">Dompet Digital</h3>
-                <p className="text-sm text-neutral-500">Semua e-wallet terpopuler tersedia via QRIS</p>
+                <h3 className="font-semibold text-neutral-900 mb-1">
+                  Dompet Digital
+                </h3>
+                <p className="text-sm text-neutral-500">
+                  Semua e-wallet terpopuler tersedia via QRIS
+                </p>
               </div>
             </div>
           </Card>
@@ -1027,27 +1111,38 @@ export default function Landing() {
       </section>
 
       {/* ================= LOKASI ================= */}
-      <section id="lokasi" className="scroll-mt-20 bg-neutral-50 py-24 lg:py-32">
+      <section
+        id="lokasi"
+        className="scroll-mt-20 bg-neutral-50 py-24 lg:py-32"
+      >
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="mb-16">
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
               Lokasi <span className="text-[#C90000]">Parkir</span>
             </h2>
             <p className="text-neutral-500 max-w-2xl">
-              Kami berlokasi di Pelabuhan Tanjung Perak, Surabaya yang strategis dan mudah diakses
+              Kami berlokasi di Pelabuhan Tanjung Perak, Surabaya yang strategis
+              dan mudah diakses
             </p>
           </div>
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Info */}
             <div className="space-y-8">
               <div>
-                <h3 className="text-lg font-semibold text-neutral-900 mb-2">Alamat</h3>
-                <p className="text-neutral-600">Jl. Perak Timur, Pelabuhan Tanjung Perak, Surabaya, Jawa Timur 60188</p>
+                <h3 className="text-lg font-semibold text-neutral-900 mb-2">
+                  Alamat
+                </h3>
+                <p className="text-neutral-600">
+                  Jl. Perak Timur, Pelabuhan Tanjung Perak, Surabaya, Jawa Timur
+                  60188
+                </p>
               </div>
 
               <div>
-                <h3 className="text-lg font-semibold text-neutral-900 mb-2">Jam Operasional</h3>
+                <h3 className="text-lg font-semibold text-neutral-900 mb-2">
+                  Jam Operasional
+                </h3>
                 <div className="space-y-1 text-neutral-600">
                   <p>Senin - Jumat: 06:00 - 22:00</p>
                   <p>Sabtu - Minggu: 06:00 - 23:00</p>
@@ -1056,14 +1151,20 @@ export default function Landing() {
               </div>
 
               <div>
-                <h3 className="text-lg font-semibold text-neutral-900 mb-2">Hubungi Kami</h3>
-                <a 
+                <h3 className="text-lg font-semibold text-neutral-900 mb-2">
+                  Hubungi Kami
+                </h3>
+                <a
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-sm font-medium text-white bg-green-500 hover:bg-green-600 px-4 py-2.5 rounded-lg transition-colors"
                 >
-                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                  <svg
+                    className="w-4 h-4"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
                     <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.869 1.271c-1.477.784-2.66 1.922-3.505 3.289-1.668 2.663-1.996 5.976-.789 8.831 1.326 3.038 4.009 5.137 7.226 5.514.691.079 1.385.12 2.074.12.694 0 1.386-.041 2.074-.12 3.217-.377 5.9-2.476 7.226-5.514 1.207-2.855.879-6.168-.789-8.831-.845-1.367-2.028-2.505-3.505-3.289a9.87 9.87 0 00-4.869-1.271zm0 1.802c2.476 0 4.5 2.013 4.5 4.5s-2.024 4.5-4.5 4.5c-2.476 0-4.5-2.013-4.5-4.5s2.024-4.5 4.5-4.5z" />
                   </svg>
                   WhatsApp Kami
@@ -1088,12 +1189,15 @@ export default function Landing() {
         </div>
       </section>
 
-
-      <section id="testimoni" className="scroll-mt-20 bg-neutral-50 py-24 lg:py-32">
+      <section
+        id="testimoni"
+        className="scroll-mt-20 bg-neutral-50 py-24 lg:py-32"
+      >
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="max-w-2xl mb-16">
             <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-4">
-              Kata mereka <span className="text-[#C90000]">Tentang</span> Parkir ini
+              Kata mereka <span className="text-[#C90000]">Tentang</span> Parkir
+              ini
             </h2>
             <p className="text-neutral-500 leading-relaxed">
               Pengalaman langsung dari admin, petugas, dan owner yang memakai
@@ -1110,7 +1214,9 @@ export default function Landing() {
                   <div className="mb-6">
                     <Bintang jumlah={t.bintang} />
                   </div>
-                  <p className="text-neutral-700 leading-relaxed mb-8">"{t.teks}"</p>
+                  <p className="text-neutral-700 leading-relaxed mb-8">
+                    "{t.teks}"
+                  </p>
                 </div>
                 <div className="flex items-center gap-4">
                   <Avatar nama={t.nama} index={i} />
@@ -1126,7 +1232,10 @@ export default function Landing() {
       </section>
 
       {/* ================= Komentar ================= */}
-      <section id="komentar" className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32">
+      <section
+        id="komentar"
+        className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 py-24 lg:py-32"
+      >
         <div className="flex items-center gap-3 mb-1">
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">
             Komentar pengguna
@@ -1148,13 +1257,23 @@ export default function Landing() {
             <p className="text-xs text-neutral-500 mb-6">
               Bagikan pengalaman Anda memakai ParkirKu di sini.
             </p>
-            <form onSubmit={handleCommentSubmit} className="space-y-4" noValidate>
+            <form
+              onSubmit={handleCommentSubmit}
+              className="space-y-4"
+              noValidate
+            >
               <div className="rounded-2xl bg-neutral-50 border border-neutral-200 px-4 py-3">
                 <p className="text-xs text-neutral-500 mb-2">Rating Anda</p>
-                <RatingInput value={commentRating} onChange={setCommentRating} />
+                <RatingInput
+                  value={commentRating}
+                  onChange={setCommentRating}
+                />
               </div>
               <div>
-                <label htmlFor="comment-name" className="block text-xs text-neutral-500 mb-1.5">
+                <label
+                  htmlFor="comment-name"
+                  className="block text-xs text-neutral-500 mb-1.5"
+                >
                   Nama
                 </label>
                 <input
@@ -1168,7 +1287,10 @@ export default function Landing() {
               </div>
               <div>
                 <div className="flex items-center justify-between mb-1.5">
-                  <label htmlFor="comment-text" className="text-xs text-neutral-500">
+                  <label
+                    htmlFor="comment-text"
+                    className="text-xs text-neutral-500"
+                  >
                     Komentar
                   </label>
                   <span className="text-[10px] text-neutral-400">
@@ -1178,17 +1300,40 @@ export default function Landing() {
                 <textarea
                   id="comment-text"
                   value={commentText}
-                  onChange={(e) => setCommentText(e.target.value.slice(0, KOMENTAR_MAX_LEN))}
+                  onChange={(e) =>
+                    setCommentText(e.target.value.slice(0, KOMENTAR_MAX_LEN))
+                  }
                   placeholder="Tulis komentar Anda..."
                   rows={4}
                   className="w-full rounded-xl bg-white border border-neutral-200 px-3.5 py-2.5 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900 resize-none transition-shadow"
                 />
               </div>
               {commentError && (
-                <p className="flex items-center gap-1.5 text-xs text-rose-600" role="alert">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" className="shrink-0" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="2" />
-                    <path d="M12 8v5M12 16h.01" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <p
+                  className="flex items-center gap-1.5 text-xs text-rose-600"
+                  role="alert"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    className="shrink-0"
+                    aria-hidden="true"
+                  >
+                    <circle
+                      cx="12"
+                      cy="12"
+                      r="9"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    />
+                    <path
+                      d="M12 8v5M12 16h.01"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                    />
                   </svg>
                   {commentError}
                 </p>
@@ -1200,9 +1345,26 @@ export default function Landing() {
               >
                 {commentSubmitting ? (
                   <>
-                    <svg className="animate-spin h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="3" opacity="0.25" />
-                      <path d="M21 12a9 9 0 00-9-9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+                    <svg
+                      className="animate-spin h-3.5 w-3.5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="9"
+                        stroke="currentColor"
+                        strokeWidth="3"
+                        opacity="0.25"
+                      />
+                      <path
+                        d="M21 12a9 9 0 00-9-9"
+                        stroke="currentColor"
+                        strokeWidth="3"
+                        strokeLinecap="round"
+                      />
                     </svg>
                     Mengirim...
                   </>
@@ -1246,18 +1408,24 @@ export default function Landing() {
                 <div className="flex items-start justify-between gap-3 mb-3">
                   <div className="flex items-center gap-3 min-w-0">
                     <Avatar nama={c.nama} index={i} size="h-9 w-9 text-sm" />
-                    <p className="text-sm font-medium text-neutral-900 truncate">{c.nama}</p>
+                    <p className="text-sm font-medium text-neutral-900 truncate">
+                      {c.nama}
+                    </p>
                   </div>
                   <Bintang jumlah={c.rating ?? 5} />
                 </div>
-                <p className="text-sm text-neutral-500 leading-relaxed">{c.teks}</p>
+                <p className="text-sm text-neutral-500 leading-relaxed">
+                  {c.teks}
+                </p>
 
                 {c.balasan && (
                   <div className="mt-3 pl-3 border-l-2 border-neutral-200 bg-neutral-50 rounded-r-md py-2 pr-2">
                     <p className="text-xs font-semibold text-neutral-900 mb-1">
                       Balasan Admin
                     </p>
-                    <p className="text-sm text-neutral-500 leading-relaxed">{c.balasan}</p>
+                    <p className="text-sm text-neutral-500 leading-relaxed">
+                      {c.balasan}
+                    </p>
                   </div>
                 )}
               </div>
@@ -1267,12 +1435,18 @@ export default function Landing() {
       </section>
 
       {/* ================= Bantuan (CTA) ================= */}
-      <section id="bantuan" className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 pb-24">
+      <section
+        id="bantuan"
+        className="scroll-mt-20 max-w-7xl mx-auto px-6 md:px-12 pb-24"
+      >
         <div className="bg-neutral-50 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-xl font-semibold text-neutral-900 mb-1">Butuh bantuan?</p>
+            <p className="text-xl font-semibold text-neutral-900 mb-1">
+              Butuh bantuan?
+            </p>
             <p className="text-sm text-neutral-500">
-              Lihat pertanyaan umum seputar akun dan cara pakai di halaman Bantuan.
+              Lihat pertanyaan umum seputar akun dan cara pakai di halaman
+              Bantuan.
             </p>
           </div>
           <Link
@@ -1288,7 +1462,9 @@ export default function Landing() {
       <div className="fixed bottom-6 right-6 z-50">
         {helpOpen && (
           <div className="mb-3 w-64 rounded-2xl bg-white border border-neutral-200 p-4 shadow-2xl">
-            <p className="text-sm font-semibold text-neutral-900 mb-1">Bantuan cepat</p>
+            <p className="text-sm font-semibold text-neutral-900 mb-1">
+              Bantuan cepat
+            </p>
             <p className="text-xs text-neutral-500 mb-3">
               Chat langsung dengan admin, atau buka daftar pertanyaan umum.
             </p>
@@ -1299,7 +1475,13 @@ export default function Landing() {
                 rel="noreferrer"
                 className="flex items-center justify-center gap-2 rounded-full bg-emerald-600 text-white font-medium px-3 py-2.5 text-xs hover:bg-emerald-500 transition-colors"
               >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
                   <path
                     d="M4 20l1.4-4.2A8 8 0 1112 20a8 8 0 01-4.6-1.4L4 20z"
                     stroke="currentColor"
@@ -1332,9 +1514,26 @@ export default function Landing() {
           aria-expanded={helpOpen}
           className="h-12 w-12 rounded-full bg-neutral-900 text-white flex items-center justify-center shadow-2xl hover:bg-neutral-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="2" />
-            <path d="M9.5 9a2.5 2.5 0 115 .5c0 1.5-2.5 1.5-2.5 3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="9"
+              stroke="currentColor"
+              strokeWidth="2"
+            />
+            <path
+              d="M9.5 9a2.5 2.5 0 115 .5c0 1.5-2.5 1.5-2.5 3"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+            />
             <circle cx="12" cy="17" r="1" fill="currentColor" />
           </svg>
         </button>
@@ -1372,7 +1571,14 @@ export default function Landing() {
                 Sistem manajemen parkir terpadu untuk Admin, Petugas, dan Owner.
               </p>
               <div className="flex items-start gap-2 max-w-xs mb-4">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" className="shrink-0 mt-0.5 text-[#C90000]" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  className="shrink-0 mt-0.5 text-[#C90000]"
+                  aria-hidden="true"
+                >
                   <path
                     d="M12 21s-7-6.1-7-11a7 7 0 1114 0c0 4.9-7 11-7 11z"
                     stroke="currentColor"
@@ -1380,9 +1586,17 @@ export default function Landing() {
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
-                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.75" />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.5"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                  />
                 </svg>
-                <p className="text-xs text-neutral-400 leading-relaxed">{BRAND_ADDRESS}</p>
+                <p className="text-xs text-neutral-400 leading-relaxed">
+                  {BRAND_ADDRESS}
+                </p>
               </div>
               <div className="flex items-center gap-3">
                 <img
@@ -1391,8 +1605,12 @@ export default function Landing() {
                   className="h-9 w-9 shrink-0 object-contain"
                 />
                 <div className="leading-tight">
-                  <p className="text-xs text-neutral-400">Dikembangkan oleh siswa</p>
-                  <p className="text-xs font-medium text-white">SMK Negeri 1 Sanden, Bantul</p>
+                  <p className="text-xs text-neutral-400">
+                    Dikembangkan oleh siswa
+                  </p>
+                  <p className="text-xs font-medium text-white">
+                    SMK Negeri 1 Sanden, Bantul
+                  </p>
                 </div>
               </div>
             </div>
@@ -1401,7 +1619,10 @@ export default function Landing() {
               <ul className="space-y-3 text-sm text-neutral-400">
                 {NAV_LINKS.map((item) => (
                   <li key={item.href}>
-                    <a href={item.href} className="hover:text-white transition-colors">
+                    <a
+                      href={item.href}
+                      className="hover:text-white transition-colors"
+                    >
                       {item.label}
                     </a>
                   </li>
@@ -1412,16 +1633,36 @@ export default function Landing() {
               <h4 className="text-sm font-semibold mb-4 text-white">Portal</h4>
               <ul className="space-y-3 text-sm text-neutral-400">
                 <li>
-                  <Link to="/admin" className="hover:text-white transition-colors">Admin</Link>
+                  <Link
+                    to="/admin"
+                    className="hover:text-white transition-colors"
+                  >
+                    Admin
+                  </Link>
                 </li>
                 <li>
-                  <Link to="/petugas" className="hover:text-white transition-colors">Petugas</Link>
+                  <Link
+                    to="/petugas"
+                    className="hover:text-white transition-colors"
+                  >
+                    Petugas
+                  </Link>
                 </li>
                 <li>
-                  <Link to="/owner" className="hover:text-white transition-colors">Owner</Link>
+                  <Link
+                    to="/owner"
+                    className="hover:text-white transition-colors"
+                  >
+                    Owner
+                  </Link>
                 </li>
                 <li>
-                  <Link to="/bantuan" className="hover:text-white transition-colors">Bantuan</Link>
+                  <Link
+                    to="/bantuan"
+                    className="hover:text-white transition-colors"
+                  >
+                    Bantuan
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -1429,7 +1670,12 @@ export default function Landing() {
               <h4 className="text-sm font-semibold mb-4 text-white">Kontak</h4>
               <ul className="space-y-3 text-sm text-neutral-400">
                 <li>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
+                  <a
+                    href={WHATSAPP_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="hover:text-white transition-colors"
+                  >
                     WhatsApp Admin
                   </a>
                 </li>
@@ -1448,4 +1694,3 @@ export default function Landing() {
     </div>
   );
 }
-
