@@ -175,7 +175,7 @@ const KOMENTAR_SEED = [
   {
     id: "seed-4",
     nama: "buby-dev",
-    teks: "Jika semangatmu hilang ,Ingatlah betapa semangatnya dirimu saat pertama kali kamu memulainya   -buby",
+    teks: "Jika semangatmu hilang ,Ingatlah betapa semangatnya dirimu saat pertama kali kamu memulainya",
     rating: 5,
   },
 ];
